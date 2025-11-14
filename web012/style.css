@@ -1,0 +1,161 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+body{
+     background-color: azure;
+}
+header{
+    background-color: rgba(119, 142, 172, 0.76);
+    height: 80px;
+    width: 100%;
+    position: fixed;
+}
+h1{
+    color: rgb(0, 0, 0);
+    position: absolute;
+    left: 120px;
+    top: 0;
+    line-height: 80px;
+    background-image: url(image/Logo.svg);
+    background-size: cover;
+    background-position: center;
+    width: 300px;
+    text-indent: -99999999px;
+}
+
+header ul{
+    position: absolute;
+    right: 5vw;
+    top: 0;
+    line-height: 80px;
+}
+
+header li{
+    display: inline;
+    margin-right: 4vw;
+}
+
+header a{
+    color: black;
+    text-decoration: none;
+}
+
+header a:hover{
+    color: rgb(164, 216, 235);
+    text-decoration: line-through;
+
+}
+
+.new{
+    background-color: rgb(126, 171, 197);
+    color: white;
+    height: 95vh;
+    background-image: url(image/背景圖_PhotoGrid.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.new h2{
+    font-size: 40px;
+    margin-top: 60px;
+}
+
+.new p{
+    color: rgb(214, 230, 245);
+    font-size: 18px;
+    margin: 25px 0px;
+}
+
+.new a{
+    color: #f5dada;
+    text-decoration: none;
+    border: 1px dotted #acacac;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.about{
+    background-color: #dbdbdb;
+    color: white;
+    height: 200px;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    line-height: 1.8em;
+}
+
+footer{
+    background-color:black;
+    color: white;
+    height: 60px;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    font-size:14px;
+}
+
+.discount{
+    display:flex ;
+}
+
+.discount img{
+    width:50%;
+}
+
+.info{
+    width:50%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.info h2{
+    font-size: 40px;
+    margin-bottom: 30px;
+    color: black;
+}
+
+.info p{
+    text-align: center;
+    line-height: 2em;
+}
+
+.limited{
+     display: flex;
+     justify-content: space-between;
+     background-color: #d4833267;
+     align-items: center;
+     padding: 100px 180px 80px ;
+
+}
+
+.limited div{
+    width: 300px;
+    text-align: center;
+
+}
+
+.limited img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.limited h3{
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.limited p{
+    font-size: 14px;
+    line-height: 1.6em;
+}
